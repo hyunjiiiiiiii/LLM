@@ -1,3 +1,8 @@
+.DS_Store
+._.DS_Store
+**/.DS_Store
+**/._.DS_Store
+
 1_Bert-Model/ner_fine_tuned_model
 1_Bert-Model/test-ner/
 1_Bert-Model/tokenizer/
