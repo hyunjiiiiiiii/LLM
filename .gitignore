@@ -1,2 +1,5 @@
-1_Bert-Model/
+1_Bert-Model/ner_fine_tuned_model
+1_Bert-Model/test-ner/
+1_Bert-Model/tokenizer/
+
 LLM/
